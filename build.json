@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-20T10:19:01+02:00",
+ "built_at": "2026-12-20T14:47:11+02:00",
  "mode": "intraday",
- "run_id": "50599319818",
+ "run_id": "50625348742",
  "event": "workflow_dispatch",
- "page_sha256": "e9d3efa301336c196c18ef9b00b5df80c2f3dfb425e229230c396116adccf1c5"
+ "page_sha256": "a8f91d6d5f8c8ea321a70403dc7dac9b403433c93934d35278925db5d6eda198"
 }
